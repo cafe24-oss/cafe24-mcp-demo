@@ -85,7 +85,7 @@ This setting is managed through the `~/.cursor/mcp.json` file. Add the MCP items
 ```
 User: "I'm looking for a black dress suitable for a woman in her 30s. Find one for around 100,000 KRW and show me the product link."
 ```
-![Cursor 샘플 1](resources/cursor_sample_en.png)
+
 
 ## 3\) Connecting MCP with Google ADK (Agent Development Kit)
 
