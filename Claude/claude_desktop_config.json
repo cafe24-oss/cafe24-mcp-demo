@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "cafe24-mall-mcp": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://{MALL_ID}.cafe24api.com/api/mcp"
+      ]
+    },
+    "cafe24-catelog-mcp": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://mcp-catalog.cafe24.com/api/mcp"
+      ]
+    }
+  }
+}
